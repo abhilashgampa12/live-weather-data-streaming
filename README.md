@@ -4,7 +4,7 @@ A complete data pipeline to stream real-time weather and air quality data from [
 
 ---
 
-## 🚀 Architecture Overview
+## 🚀 Architecture Overview--
 
 1. **WeatherAPI Key** securely stored in **Azure Key Vault**
 2. Data fetched using **Python (Databricks)** or **Azure Function** (Managed Identity)
